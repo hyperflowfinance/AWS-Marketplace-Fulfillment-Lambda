@@ -60,8 +60,8 @@ jobs:
         id: app
         uses: actions/create-github-app-token@v2
         with:
-          app-id: ${{ secrets.PROD_DEPLOY_APP_ID }}
-          private-key: ${{ secrets.PROD_DEPLOY_APP_PRIVATE_KEY }}
+          app-id: ${{ secrets.INFRA_PR_APP_ID }}
+          private-key: ${{ secrets.INFRA_PR_APP_PRIVATE_KEY }}
           repositories: infra-shared
 
       - name: Release to stage (infra-shared pin PR, FAST_STAGE deploy, merge)
